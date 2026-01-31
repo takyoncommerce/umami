@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="Takyon\Umami\Block\Adminhtml\System\Config\Group\Meta"
+                 type="Takyon\Core\Block\Adminhtml\System\Config\Group\Meta">
+        <arguments>
+            <argument name="moduleCode" xsi:type="string">umami</argument>
+            <argument name="version" xsi:type="string">2026.1</argument>
+            <argument name="documentationUrl"
+                      xsi:type="string">https://takyoncommerce.com/docs/umami</argument>
+        </arguments>
+    </virtualType>
+</config>

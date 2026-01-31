@@ -1,0 +1,15 @@
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Takyon\Umami\ViewModel\Init $viewModel */
+/** @var \Magento\Framework\Escaper $escaper */
+
+$viewModel = $block->getData('view_model');
+$scriptUrl = $viewModel->getScriptUrl();
+$websiteId = $viewModel->getUmamiWebsiteId();
+?>
+
+<?php if ($viewModel->isEnabled() && $scriptUrl && $websiteId): ?>
+    <script defer
+            src="<?= $escaper->escapeUrl($scriptUrl) ?>"
+            data-website-id="<?= $escaper->escapeHtmlAttr($websiteId) ?>"></script>
+<?php endif; ?>
